@@ -22,7 +22,7 @@ st.write(
     "of loan default using the FT-Transformer model."
 )
 
-DEPLOY_DIR = "/content/drive/MyDrive/FT_Transformer_Deployment"
+DEPLOY_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Streamlit caching decorator: to load and initialise an object once and reuse
 @st.cache_resource
